@@ -1,0 +1,15 @@
+
+from pydantic import BaseModel
+from typing import Optional
+
+
+class TaskCreate(BaseModel):
+    title: str
+    description: Optional[str] = None
+    status: str = "Pending"
+
+
+class TaskUpdate(BaseModel):
+    title: str
+    description: Optional[str] = None
+    status: str
